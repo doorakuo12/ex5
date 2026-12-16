@@ -1,59 +1,59 @@
 [
         {
-                "image":"images/s1.jpg",
+                "image":"images/a1.jpg",
                 "title":"海景",
                 "material":"照片",
                 "size":"20 x 30 cm",
                 "year":"2023",
-                "type":"sea"
+                "type":"AFRO KEN"
         },
         {
-                "image":"images/s2.jpg",
+                "image":"images/a2.jpg",
                 "title":"海景",
                 "material":"照片",
                 "size":"20 x 30 cm",
                 "year":"2023",
-                "type":"sea"
+                "type":"AFRO KEN"
         },
         {
-                "image":"images/s3.jpg",
+                "image":"images/a3.jpg",
                 "title":"海景",
                 "material":"照片",
                 "size":"20 x 30 cm",
                 "year":"2026",
-                "type":"sea"
+                "type":"AFRO KEN"
         },
     {
-                "image":"images/b1.jpg",
+                "image":"images/k1.jpg",
                 "title":"瓢蟲",
                 "material":"照片",
                 "size":"20 x 30 cm",
                 "year":"2024",
-                "type":"insect"
+                "type":"HELLO KITTY"
         },
     {
-                "image":"images/b2.jpg",
+                "image":"images/k2.jpg",
                 "title":"蝸牛",
                 "material":"照片",
                 "size":"20 x 30 cm",
-                "year":"2024",
-                "type":"insect"
+                "year":"2023",
+                "type":"HELLO KITTY"
         },
     {
-                "image":"images/f1.jpg",
+                "image":"images/o1.jpg",
                 "title":"花朵",
                 "material":"照片",
                 "s":"20 x 30 cm",
                 "year":"2025",
-                "type":"flower"
+                "type":"OTHER"
         },
    
     {
-                "image":"images/f2.jpg",
-                "title":"橡果實",
+                "image":"images/o2.jpg",
+                "title":"阿夫犬拉鏈袋",
                 "material":"照片",
                 "size":"20 x 30 cm",
                 "year":"2026",
-                "type":"flower"
+                "type":"OTHER"
         }
 ]

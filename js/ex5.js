@@ -20,7 +20,7 @@ $(document).ready(function(){
 //click event
 	$(".list").click(function(){
     $(this).addClass("ch_bg").siblings().removeClass("ch_bg");
-    getcon('js/list.json',$(this).data("file"));
+    getcon('js/list.json',$(this).data("file"));//點擊當下記錄下變數值
 		var _index = $(this).index();
 		$(".content").stop(true, true).hide().eq(_index).fadeIn(600); 
 	});
@@ -48,7 +48,7 @@ function getcon(filename, type) { //type影響觸發點擊事件的關鍵，讓�
               html += '</div>'//加這行包起上面東西
               
               if(en.type == type){
-              $(".content").append(html);} //加這行包起上面東西
+              $(".content").append(html);} //加這行包起上面東西，將內容以變數html串接，在一筆筆插入section容器中
         });
 
         });
@@ -56,7 +56,7 @@ function getcon(filename, type) { //type影響觸發點擊事件的關鍵，讓�
         }
 
 
-//first but
+//first but觸發點擊事件
       $(".list").eq(0).addClass("ch_bg");
       $(".list").eq(0).click();
 

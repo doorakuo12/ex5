@@ -1,50 +1,50 @@
 [
         {
                 "image":"images/a1.jpg",
-                "title":"海景",
+                "title":"彩色袋子",
                 "material":"照片",
-                "size":"20 x 30 cm",
-                "year":"2023",
+                "size":"一顆爆炸頭...",
+                "year":"2025",
                 "type":"afroken"
         },
         {
                 "image":"images/a2.jpg",
-                "title":"海景",
+                "title":"藍色爆炸頭",
                 "material":"照片",
-                "size":"20 x 30 cm",
-                "year":"2023",
+                "size":"超迷你帶在身邊",
+                "year":"2026",
                 "type":"afroken"
         },
         {
                 "image":"images/a3.jpg",
-                "title":"海景",
+                "title":"大爆炸狗",
                 "material":"照片",
-                "size":"20 x 30 cm",
+                "size":"巨無霸當家中看守犬",
                 "year":"2026",
                 "type":"afroken"
         },
     {
                 "image":"images/k1.jpg",
-                "title":"瓢蟲",
+                "title":"豹紋凱蒂",
                 "material":"照片",
-                "size":"20 x 30 cm",
+                "size":"亮面毛毛",
                 "year":"2024",
                 "type":"hellokitty"
         },
     {
                 "image":"images/k2.jpg",
-                "title":"蝸牛",
+                "title":"粉色凱蒂",
                 "material":"照片",
-                "size":"20 x 30 cm",
-                "year":"2023",
+                "size":"軟軟毛毛",
+                "year":"2024",
                 "type":"hellokitty"
         },
     {
                 "image":"images/o1.jpg",
-                "title":"花朵",
+                "title":"Abby Codobby",
                 "material":"照片",
-                "s":"20 x 30 cm",
-                "year":"2025",
+                "size":"環球影城好讓人幸福",
+                "year":"2026",
                 "type":"other"
         },
    
@@ -52,8 +52,8 @@
                 "image":"images/o2.jpg",
                 "title":"阿夫犬拉鏈袋",
                 "material":"照片",
-                "size":"20 x 30 cm",
-                "year":"2026",
+                "size":"很好裝！",
+                "year":"2025",
                 "type":"other"
         }
 ]

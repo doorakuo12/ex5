@@ -50,6 +50,10 @@ header{
     display:flex;
 }
 
+.menu svg {
+    fill:rgb(227, 42, 42);
+}
+
 /*logo*/
 .logo{
     flex:1;

@@ -90,6 +90,8 @@ nav a{
 .swiper{
     width: 100%;
     height: 60vh;
+    --swiper-navigation-color: rgb(75, 228, 252);  /* 左右箭頭顏色 */
+    --swiper-pagination-color: rgb(75, 228, 252);  /* 分頁圓點顏色 */
 }
 
 .swiper-slide{
